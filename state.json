@@ -1,10 +1,21 @@
 {
   "baseline_as_of": "2026-11-25T07:00:00Z",
   "baseline_revid": 1387041075,
-  "changes": [],
-  "last_checked": "2026-11-25T10:46:13Z",
-  "last_rev_timestamp": "2026-11-22T03:47:22Z",
-  "last_revid": 1387041075,
+  "changes": [
+    {
+      "diff": true,
+      "edits": 3,
+      "found": "2026-11-29T21:17:07Z",
+      "from": 1387041075,
+      "name": "1387041075-1388199657",
+      "suspicious_shrink": false,
+      "to": 1388199657,
+      "truncated": false
+    }
+  ],
+  "last_checked": "2026-11-29T21:17:07Z",
+  "last_rev_timestamp": "2026-11-27T01:06:43Z",
+  "last_revid": 1388199657,
   "page": "Wikipedia:Signs_of_AI_writing",
   "watcher_version": "0.2.2"
 }

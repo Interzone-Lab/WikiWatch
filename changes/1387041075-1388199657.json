@@ -1,0 +1,25 @@
+{
+  "from": 1387041075,
+  "to": 1388199657,
+  "truncated": false,
+  "revisions": [
+    {
+      "revid": 1387897756,
+      "timestamp": "2026-11-25T22:43:03Z",
+      "size": 184073,
+      "comment": "/* External links */ fix"
+    },
+    {
+      "revid": 1388167371,
+      "timestamp": "2026-11-26T21:55:59Z",
+      "size": 184016,
+      "comment": "Previous version had a link to a non-existent subsection of this page; updated the internal link."
+    },
+    {
+      "revid": 1388199657,
+      "timestamp": "2026-11-27T01:06:43Z",
+      "size": 184090,
+      "comment": "/* Your detection ability */ added hatnote to new essay"
+    }
+  ]
+}
