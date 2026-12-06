@@ -1,0 +1,49 @@
+{
+  "from": 1388199657,
+  "to": 1389557581,
+  "truncated": false,
+  "revisions": [
+    {
+      "revid": 1389311897,
+      "timestamp": "2026-12-03T00:52:06Z",
+      "size": 185451,
+      "comment": "/* Undue emphasis on identification by primary or tertiary sources */ found an example from earlier this year"
+    },
+    {
+      "revid": 1389312341,
+      "timestamp": "2026-12-03T00:55:35Z",
+      "size": 185465,
+      "comment": "/* Undue emphasis on notability, attribution, and media coverage */"
+    },
+    {
+      "revid": 1389424820,
+      "timestamp": "2026-12-03T16:54:33Z",
+      "size": 185236,
+      "comment": "/* Canned assurance of adherence to Wikipedia policies and guidelines */ rewrote a bit, added real human edit summary examples"
+    },
+    {
+      "revid": 1389424865,
+      "timestamp": "2026-12-03T16:54:54Z",
+      "size": 185151,
+      "comment": "/* Canned assurance of adherence to Wikipedia policies and guidelines */"
+    },
+    {
+      "revid": 1389425302,
+      "timestamp": "2026-12-03T16:58:13Z",
+      "size": 185270,
+      "comment": "/* Overemphasis on parameter/template names and markup idiosyncracies */"
+    },
+    {
+      "revid": 1389557347,
+      "timestamp": "2026-12-04T11:45:27Z",
+      "size": 185270,
+      "comment": "/* Canned assurance of adherence to Wikipedia policies and guidelines */ stray comma"
+    },
+    {
+      "revid": 1389557581,
+      "timestamp": "2026-12-04T11:48:27Z",
+      "size": 185269,
+      "comment": "/* Reference to AfC review */ the reduplication of \"statement\" and \"state\" here has bugged me since I first wrote it"
+    }
+  ]
+}
