@@ -1,0 +1,103 @@
+{
+  "from": 1389557581,
+  "to": 1390786860,
+  "truncated": false,
+  "revisions": [
+    {
+      "revid": 1389877657,
+      "timestamp": "2026-12-06T06:29:37Z",
+      "size": 185310,
+      "comment": "I marked one source as possibly unreliable since it is made by a single youtube channel which seems to be ran by a single person reporting on their own experience, not reliable to show the overall trends of GPT-6 if this is the only source for that information."
+    },
+    {
+      "revid": 1390321760,
+      "timestamp": "2026-12-08T20:28:11Z",
+      "size": 185303,
+      "comment": "/* Overemphasis on presence/reliability of citations */ after ~7000 human edit summaries gathered I feel comfortable saying that mentioning citations is not uncommon, but I've found literally one summary that even vaguely resembles the AI template, and it's still much shorter"
+    },
+    {
+      "revid": 1390338269,
+      "timestamp": "2026-12-08T22:56:04Z",
+      "size": 185301,
+      "comment": "/* Undue emphasis on identification by primary or tertiary sources */ Changed \"his/her\" to \"their\"."
+    },
+    {
+      "revid": 1390526244,
+      "timestamp": "2026-12-09T19:28:33Z",
+      "size": 185161,
+      "comment": "/*  Edit summaries */ tweaked a bit; vagueness in edit summaries actually seems to be the opposite of an AI sign, especially nowadays"
+    },
+    {
+      "revid": 1390540210,
+      "timestamp": "2026-12-09T21:06:50Z",
+      "size": 185172,
+      "comment": "/* */ Add {{noindex}}, not that it'll help much"
+    },
+    {
+      "revid": 1390547328,
+      "timestamp": "2026-12-09T22:07:07Z",
+      "size": 186150,
+      "comment": "/* Collaborative communication */ added example mentioned in [[Wikipedia talk:Canned user pages#c-Gnomingstuff-20261209190400-Gnomingstuff-20260901233100|this comment]]"
+    },
+    {
+      "revid": 1390628759,
+      "timestamp": "2026-12-10T07:24:32Z",
+      "size": 186160,
+      "comment": "/* Hedging disclaimers about source availability and recommended usage */ re-ordered this in reverse chronological order, condensed a bit"
+    },
+    {
+      "revid": 1390631001,
+      "timestamp": "2026-12-10T07:43:18Z",
+      "size": 186263,
+      "comment": "/* Canned assurance of adherence to Wikipedia policies and guidelines */ maybe clearer?"
+    },
+    {
+      "revid": 1390631252,
+      "timestamp": "2026-12-10T07:45:03Z",
+      "size": 186244,
+      "comment": "/* Canned assurance of adherence to Wikipedia policies and guidelines */ swap second example, this section isn't just about itemizing policy but the general thing of it"
+    },
+    {
+      "revid": 1390668401,
+      "timestamp": "2026-12-10T11:20:22Z",
+      "size": 185765,
+      "comment": "/* Overuse of em dashes (2022–September 2026) */"
+    },
+    {
+      "revid": 1390676129,
+      "timestamp": "2026-12-10T12:21:08Z",
+      "size": 189477,
+      "comment": "/* Undue emphasis on notability, attribution, and media coverage */ found a rich example"
+    },
+    {
+      "revid": 1390676647,
+      "timestamp": "2026-12-10T12:25:13Z",
+      "size": 189517,
+      "comment": "/* Undue emphasis on notability, attribution, and media coverage */ actually, the Hirn example belongs under AIIDENTIFY"
+    },
+    {
+      "revid": 1390701500,
+      "timestamp": "2026-12-10T15:20:49Z",
+      "size": 189528,
+      "comment": "/* Canned assurance of adherence to Wikipedia policies and guidelines */"
+    },
+    {
+      "revid": 1390703726,
+      "timestamp": "2026-12-10T15:34:42Z",
+      "size": 189489,
+      "comment": "/* Overemphasis on presence/reliability of citations */ rewrote to hopefully further drive home the difference between human and AI mention of citations; removed phrases to watch that don't actually appear in many AI edit summaries I have collected"
+    },
+    {
+      "revid": 1390786642,
+      "timestamp": "2026-12-10T23:28:02Z",
+      "size": 189384,
+      "comment": "/* Overemphasis on parameter/template names and markup idiosyncracies */ both of these are way more common in human summaries than I thought"
+    },
+    {
+      "revid": 1390786860,
+      "timestamp": "2026-12-10T23:29:17Z",
+      "size": 189384,
+      "comment": "/* Biases in content */"
+    }
+  ]
+}

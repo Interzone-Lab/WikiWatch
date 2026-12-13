@@ -1,4 +1,4 @@
-<noinclude>{{pp-protected|small=yes}}</noinclude>
+<noinclude>{{pp-protected|small=yes}}</noinclude>{{noindex}}
 {{for|encyclopedic coverage of this page|Signs of AI writing}}
 {{redirect|Wikipedia:AI writing|identifying comments in discussions|Wikipedia:Signs of AI use in comments|other uses|Wikipedia:Artificial intelligence resources}}
 {{WikiProject advice|wikiproject=WikiProject AI Cleanup|WP:AISIGNS|WP:AITELLS|WP:LLMSIGNS}}
@@ -145,7 +145,7 @@ Its significance is {{highlight|documented in}} archived school event programs a
 
 {{quote frame|
 The restaurant {{highlight|has also been mentioned in}} [[ABC News (Australia)|ABC News]] coverage relating to incidents in the surrounding precinct, underscoring its role as a well-known late-night venue in the city [of [[Adelaide]]].
-|From [[Special:Permalink/1305163154|this August 2025 revision]] to [[The Original Pancake Kitchen]]; the reference added for this sentence did not exist.}}
+|From [[Special:Diff/1305163154|this August 2025 revision]] to [[The Original Pancake Kitchen]]; the reference added for this sentence did not exist.}}
 {{cob}}
 
 {{quote frame|
@@ -154,7 +154,7 @@ His pioneering journey and ongoing policy discussions {{highlight|have been exte
 
 ==== <span class="anchor" id="AIIDENTIFY"></span>Undue emphasis on identification by primary or tertiary sources====
 {{shortcut|WP:AIDENTIFY|WP:AIIDENTIFY}}
-{{tmbox|image=none|text=Words to watch: {{strong|''Databases/records/listings/filings/materials identify/list/describe [article subject] as...'', ''was identified by [source] as [fact]...'', ''is listed in'', ''his/her professional profile lists''}}}}
+{{tmbox|image=none|text=Words to watch: {{strong|''Databases/records/listings/filings/materials identify/list/describe [article subject] as...'', ''was identified by [source] as [fact]...'', ''is listed in'', ''their professional profile lists''}}}}
 
 When an article subject is mentioned in [[WP:PRIMARY|primary or tertiary sources]] (e.g., official websites, databases, historical records), AI-generated text from 2026 on will still over-stress the existence and contents of those sources. The emphasis will generally be on how these sources ''identify'' the article subject and/or a fact about them, usually in a stilted and formulaic manner.
 
@@ -170,6 +170,37 @@ Albu was involved in undergraduate and postgraduate education in obstetrics and 
 {{highlight|His institutional curriculum vitae also lists}} invited presentations at national meetings in obstetrics, gynaecology, perinatal medicine, and prenatal ultrasonography, including the Romanian National Congress of Obstetrics and Gynaecology and the National Congress of Perinatal Medicine.
 |From [[Special:Diff/1366657080|this July 2026 revision]] to [[Draft:Dinu-Florin Albu]]}}
 
+{{ctop|bg=white|October 2026}}
+{{quote frame|
+In 1993, {{highlight|the ''[[Los Angeles Times]]'' reported on}} litigation by the NWSEO concerning the proposed relocation of a National Weather Service regional office from Los Angeles to Oxnard, California. {{highlight|The article identified Hirn as}} the union's attorney and {{highlight|reported that}} he expected to file suit concerning the relocation.
+
+In 2007, {{highlight|''[[Government Executive]]'' reported on}} a lawsuit brought by the NWSEO on behalf of part-time National Weather Service forecasters seeking Sunday premium pay. {{highlight|The article identified Hirn as}} the union's general counsel and described his argument that federal law entitled part-time employees to the same Sunday differential received by full-time employees.
+
+Hirn was {{highlight|subsequently quoted by ''[[The Washington Post]]'' in reporting concerning}} the National Weather Service. In 2012, {{highlight|he was quoted concerning}} the agency's use of budget transfers to avoid furloughs and layoffs.
+
+In 2013, {{highlight|''The Washington Post'' quoted Hirn concerning}} a proposed furlough of National Weather Service employees during the federal budget sequestration.
+
+In 2014, {{highlight|the newspaper quoted Hirn concerning}} the National Weather Service's advocacy for increased investment in weather forecasting and computing.
+
+In 2015, {{highlight|''The Washington Post'' reported on}} proposed legislation to centralize National Weather Service forecasting operations and {{highlight|quoted Hirn, identified as}} counsel to the NWSEO, concerning the union's opposition to the proposal.
+
+In 2016, {{highlight|the newspaper quoted Hirn}} concerning the effect of a proposed federal hiring freeze on the National Weather Service and the staffing of its forecast offices.
+
+In 2017, {{highlight|''[[Science (journal)|Science]]'' quoted Hirn in an article concerning}} opposition among National Weather Service employees to the nomination of [[Barry Myers]] as administrator of the [[National Oceanic and Atmospheric Administration]]. {{highlight|The article identified Hirn as}} an NWS union lawyer in Washington, D.C.
+
+[...]
+
+{{highlight|A 2009 congressional biography of Hirn stated that}} he litigated the Native Hawaiian discrimination case and that {{highlight|it was the subject of a report on [[NPR]]'s ''[[All Things Considered]]'' and of the Yale Law Journal article}}. {{highlight|The biography also identified Hirn as}} counsel for the Fort Stewart Association of Educators in the Supreme Court litigation.
+
+{{fake section|level=2|Recent federal labor litigation}}
+
+In 2023, {{highlight|''[[Government Executive]]'' reported on}} a labor dispute between the Department of Commerce and the National Weather Service Employees Organization concerning changes to federal telework policy. {{highlight|The article identified Hirn as}} an attorney representing the union and quoted him concerning the settlement of the dispute.
+
+In 2025, Hirn represented federal employee unions in litigation concerning executive actions affecting collective bargaining rights. {{highlight|''[[Government Executive]]'' identified him as}} counsel for the [[American Foreign Service Association]] in litigation before the [[United States Court of Appeals for the District of Columbia Circuit]].
+
+{{highlight|''[[Reuters]]'' also reported on}} the litigation and {{highlight|identified Hirn as}} an attorney representing the American Foreign Service Association. {{highlight|The D.C. Circuit's official oral-argument archive lists Hirn as}} one of the attorneys who argued the consolidated cases on December 15, 2025.
+|From [[Special:Diff/1379910979|this October 2026 revision]] to [[Draft:Richard J. Hirn]]}}
+
 {{quote frame|
 {{highlight|His personal website identifies him as}} a retired Indian Administrative Service (IAS) officer associated with the 1982 batch...
 |From [[Special:Permalink/1382450761|this October 2026 revision]] to [[User:Saibhakth/Sample page]]; also note [[WP:AIDISCLAIMER|AIDISCLAIMER]] and reference [[WP:AIPLACEHOLDER|placeholder]]s in the full text}}
@@ -177,6 +208,7 @@ Albu was involved in undergraduate and postgraduate education in obstetrics and 
 {{quote frame|
 {{highlight|His parliamentary biography records that}} he served as president of the Vananchal Pradesh Scheduled Caste Morcha in Ranchi during 1996–1998.
 |From [[Special:Diff/1380036610|this October 2026 revision]] to [[Braj Mohan Ram]]}}
+{{cbot}}
 
 ====<span class="anchor" id="Online presence"></span>Undue emphasis on online presence====
 {{tmbox|image=none|text=Words to watch: {{strong|''maintains an active / a strong digital presence'', ''social media presence''}}}}
@@ -401,7 +433,7 @@ The words that LLMs overuse have changed over time. For instance, the word ''[[w
 * '''2023 to mid-2024''' (GPT-4): ''Additionally'', ''boasts'', ''bolstered'', ''crucial'', ''delve'', ''emphasizing'', ''enduring'', ''garner'', ''intricate/intricacies'', ''interplay'', ''key'', ''landscape'', ''meticulously'', ''pivotal'', ''underscore'', ''tapestry'', ''testament'', ''valuable'', ''vibrant''
 * '''Mid-2024 to mid-2025''' (GPT-4o): ''align with'', ''bolstered'', ''crucial'', ''emphasizing'', ''enhance'', ''enduring'', ''fostering'', ''highlighting'', ''pivotal'', ''showcasing'', ''underscore'', ''vibrant''
 * '''Mid-2025 to mid-2026''' (GPT-5): ''emphasizing'', ''enhance'', ''highlighting'', ''showcasing'' (plus words associated with [[#Canned_emphasis_on_notability,_attribution,_and_media_coverage|"Canned emphasis on notability, attribution, and media coverage"]])
-* '''Mid-2026 and on''' (GPT-6): ''challenge'', ''clearer'', ''dependable'', ''echoed'', ''foster'', ''leverage'', ''matters'', ''multifaceted'', ''practical'', ''prioritize'', ''quietly'', ''steady'', ''universally'' (with much more [[Em-dash|period and comma usage]] and shorter sentences around a strict 8–20 word limit)<ref>{{cite web |last1=Jean-marc |first1=Buchert |title=ChatGPT-6 Astra for Writing Full Review |url=https://intellectualead.com/chatgpt-writing-review/ |website=Intellectual Lead |publisher=Intellectualead |access-date=7 October 2026 |date=10 September 2026 |url-status=live}}</ref>
+* '''Mid-2026 and on''' (GPT-6): ''challenge'', ''clearer'', ''dependable'', ''echoed'', ''foster'', ''leverage'', ''matters'', ''multifaceted'', ''practical'', ''prioritize'', ''quietly'', ''steady'', ''universally'' (with much more [[Em-dash|period and comma usage]] and shorter sentences around a strict 8–20 word limit)<ref>{{cite web |last1=Jean-marc |first1=Buchert |title=ChatGPT-6 Astra for Writing Full Review |url=https://intellectualead.com/chatgpt-writing-review/ |website=Intellectual Lead |publisher=Intellectualead |access-date=7 October 2026 |date=10 September 2026 |url-status=live}}</ref>{{Unreliable source?|date=December 2026}}
 
 The distribution of "AI vocabulary" is also somewhat different depending on the chatbot or LLM used.<ref name="Reinhart" /> Grok output is particularly idiosyncratic: it overuses superficially "scientific" words like ''causal'', ''empirical'', ''correlate'', and continues to overuse ''underscore'' as of 2026.
 
@@ -642,7 +674,15 @@ List the areas you want to contribute to. Example: “I enjoy creating and impro
 {{cob}}
 
 {{ctop|bg=white|Early 2026}}
-{{blockquote|
+{{quote frame|
+You are exactly where you should be. That message is normal and it means one simple thing: 🌿 **Your Sandbox page exists, but it has never been created before. Wikipedia is waiting for YOU to create it.** This is not an error. This is not the wrong page. This is exactly what every new editor sees the first time they open their Sandbox. And the key is this line you quoted: “Start the User:SableQuill/sandbox page.” That is the button you want. Let’s walk through this cleanly.
+
+🌿 **Step 1 — Click the link that says: “Start the User:SableQuill/sandbox page.”** It should be blue. When you click it, Wikipedia will open a blank editing box. That blank box is your Sandbox. That is where your narrative goes.
+
+🌿 Step 2 — You will now see a big empty text box This is correct. This is your drafting space. Now paste the full section into that box:
+|From [[Special:Diff/1345563821|this March 2026 revision]] to [[User:SableQuill/sandbox]]}}
+
+{{quote frame|
 Delete this section before submission. After pasting the article, convert as many items as possible in the citation list into inline references attached to the exact sentences they support. If a reviewer questions print-era sources, explain that the article relies on identifiable published books, journals and newspapers from the pre-internet period, several of which survive only as scans from original printed copies. 
 |From [[Special:Diff/1348412352|this April 2026 revision]] to [[Draft:Gurmukh Singh Jeet]]}}
 
@@ -700,53 +740,12 @@ To have a good chance of acceptance, your channel should ideally have:
 
 ===Hedging disclaimers about source availability and recommended usage ===
 {{shortcut|WP:AIDISCLAIMER}}
-{{tmbox|image=none|text=Words to watch: {{strong|''While specific details are limited/scarce...'', ''not widely available/documented/disclosed'', ''...in the provided/available sources / search results...'', ''[claim] should be [treated/presented] as... rather than...'', ''based on available information'', ''...does not by itself establish...''&nbsp;...}}}}
+{{tmbox|image=none|text=Words to watch: {{strong|''[claim] should be [treated/presented] as... rather than...'', ''based on available information'', ''...does not by itself establish...'', ''While specific details are limited/scarce...'', ''not widely available/documented/disclosed'', ''...in the provided/available sources / search results...'',&nbsp;...}}}}
 
-Chatbots will often attempt to fill perceived gaps in article content by drawing attention to the fact that there are gaps, or otherwise include cautionary disclaimers.
-
-====<span class="anchor" id="Didactic disclaimers"></span>2023–2024====
-{{shortcut|WP:DIDACTIC}}
-Older LLMs (~2023) often added didactic disclaimers about topics being "important to note".<ref name="speroemiprimary">{{cite web |last1=Spero |first1=Max |last2=Emi |first2=Bradley |title=Technical Report on the Pangram AI-Generated Text Classifier |url=https://arxiv.org/abs/2402.14873 |publisher=Arxiv |access-date=6 February 2026}}</ref> This frequently took the form of advice to an imagined reader regarding safety or controversial topics, or disambiguating topics that varied in different locales/jurisdictions. Several such disclaimers appear in OpenAI's GPT-4 system card as examples of "partial refusals".<ref name="openaicdn">{{cite web |title=GPT-4 System Card |url=https://cdn.openai.com/papers/gpt-4-system-card.pdf |website=OpenAI |access-date=16 December 2025}}</ref>
-
-{{ctop|bg=white|Examples}}
-{{blockquote|The emergence of these informal groups reflects a growing recognition of the interconnected nature of urban issues and the potential for ANCs to play a role in shaping citywide policies. {{highlight|However, it's important to note}} that these caucuses operate outside the formal ANC structure and their influence on policy decisions {{highlight|may vary}}.|From [[Special:Diff/1265416814|this 2024 revision]] to [[Advisory Neighborhood Commission]]}}
-
-{{blockquote|{{highlight|It is crucial to differentiate}} the independent AI research company based in Yerevan, Armenia, which is the subject of this report, from these unrelated organizations {{highlight|to prevent confusion}}.|From [[Special:Diff/1292938129|this 2025 revision]] to [[Wikipedia:Signs of AI writing/Examples/Robi Labs|Draft:Robi Labs]]}} 
-
-{{blockquote|{{highlight|It's important to remember}} that what's free in one country might not be free in another, so always check before you use something.|From [https://gitlab.wikimedia.org/repos/web/web-experiments-extension/-/commit/55fdbbb3decdc9b95ae0ef00e98b1108ddc3a498.diff Wikimedia's LLM-generated Simple Summary] of [[Public domain]]}}
-{{cbot}}
-
-====2024–2025====
-
-Chatbots with [[retrieval-augmented generation]] (e.g., the ability to search the web) often fail to find sources on a given topic, or to find information within the sources a user provides. When this happens, they often output a statement claiming that the information is not publicly available. They may also pair it with text about what that information "likely" may be and why it is significant. This information is entirely [[WP:OR|speculative]] (including the very claim that it's "not documented") and may be based on loosely related topics or completely fabricated. When that unknown information is about an individual's personal life, this disclaimer often states that the person "maintains a low profile", "keeps personal details private", etc. This is also speculative.
-
-{{cot|bg=#ffffff|Examples}}
-
-{{blockquote|
-Though the details of these resistance efforts {{highlight|aren't widely documented}}, they highlight her bravery...
-|From [[Special:Diff/1261964722|this December 2024 revision]] to [[Throwing Curves: Eva Zeisel]]}}
-
-{{blockquote|
-While specific information about the fauna of Studniční hora {{highlight|is limited in the provided search results}}, the mountain likely supports...
-|From [[Special:Diff/1280231958|this March 2025 revision]] to [[Studniční hora]]}}
-
-{{blockquote|
-While specific details about Kumarapediya's history or economy {{highlight|are not extensively documented in readily available sources}}, ...
-|From [[Special:Diff/1301052898|this July 2025 revision]] to [[Kumarapediya]]}}
-
-{{blockquote|
-Below is a detailed overview {{highlight|based on available information}}:
-|From [[Wikipedia:Signs of AI writing/Examples/Knowledge cutoff example 1|Draft:The Good, The Bad, The Dollar Menu 2]] (2025)}}
-
-{{blockquote|
-As an underground release, detailed lyrics are {{highlight|not widely transcribed on major sites like Genius or AZLyrics}}, likely due to the artist's limited mainstream exposure. {{highlight|My analysis is based on available track titles}}, featured artists, public song snippets from streaming platforms (e.g., Spotify, Apple Music, Deezer), and Honcho's overall discography themes. Where lyrics aren't fully accessible, {{highlight|I've inferred common motifs from similar trap tracks and Honcho's style.}}
-...For deeper insights, listening to tracks on platforms like Spotify or Deezer is recommended, as {{highlight|lyrics and production details aren't fully documented in public sources.}}
-|From [[Wikipedia:Signs of AI writing/Examples/Haiti Honcho|Draft:Haiti Honcho]] (2026)}}
-{{cob}}
+Chatbots will often attempt to fill perceived gaps in article content by drawing attention to the fact that there are gaps, or otherwise include cautionary disclaimers. The exact way they do this varies by model and year.
 
 ====Mid-2026–present====
-
-As of mid-2026, chatbots frequently include disclaimers about how sources should be used or other "corrective framings."<ref name="graphite">{{cite web |last1=Druck |first1=Gregory |last2=Paredes |first2=Jose Luis |last3=Smith |first3=Ethan |title=AI Tells |url=https://graphite.io/five-percent/research/ai-tells |website=Graphite |access-date=5 October 2026 |date=16 September 2026}}</ref> There are at least three known patterns:
+Modern chatbots frequently include disclaimers in their generated writing about how sources should be used or other "corrective framings."<ref name="graphite">{{cite web |last1=Druck |first1=Gregory |last2=Paredes |first2=Jose Luis |last3=Smith |first3=Ethan |title=AI Tells |url=https://graphite.io/five-percent/research/ai-tells |website=Graphite |access-date=5 October 2026 |date=16 September 2026}}</ref> There are at least three known patterns:
 
 * [[Wikipedia:Signs_of_AI_writing#Y_rather_than_X|Negative parallelism]] constructions, usually with "rather than", warning that a source or claim should be treated as [something speculative/subjective/symbolic] rather than [something definitive/verified].
 * Cautioning that the available information does not establish [some firm conclusion].
@@ -772,6 +771,45 @@ The subject has also been discussed in broader cultural and religious interpreta
 |From [[Special:Permalink/1381735004|this October 2026 revision]] to [[Draft:Green Arabia]]}}
 
 {{cob}}
+
+====2024–2025====
+From roughly 2024 to 2025, LLM-generated text often included highly formulaic disclaimers that certain pieces of expected information were not publicly available or not found in web searches and/or user-provided text. These disclaimers often included text about what that missing information "likely" could be, and sometimes why it is significant. This information is entirely [[WP:OR|speculative]] (including the very claim that it's "not documented") and may be based on loosely related topics or completely fabricated. When the unknown information is about an individual's personal life, these disclaimers often stated that the person "maintains a low profile", "keeps personal details private", or something similar.
+
+{{cot|bg=#ffffff|Examples}}
+
+{{blockquote|
+Though the details of these resistance efforts {{highlight|aren't widely documented}}, they highlight her bravery...
+|From [[Special:Diff/1261964722|this December 2024 revision]] to [[Throwing Curves: Eva Zeisel]]}}
+
+{{blockquote|
+While specific information about the fauna of Studniční hora {{highlight|is limited in the provided search results}}, the mountain likely supports...
+|From [[Special:Diff/1280231958|this March 2025 revision]] to [[Studniční hora]]}}
+
+{{blockquote|
+While specific details about Kumarapediya's history or economy {{highlight|are not extensively documented in readily available sources}}, ...
+|From [[Special:Diff/1301052898|this July 2025 revision]] to [[Kumarapediya]]}}
+
+{{blockquote|
+Below is a detailed overview {{highlight|based on available information}}:
+|From [[Wikipedia:Signs of AI writing/Examples/Knowledge cutoff example 1|Draft:The Good, The Bad, The Dollar Menu 2]] (2025)}}
+
+{{blockquote|
+As an underground release, detailed lyrics are {{highlight|not widely transcribed on major sites like Genius or AZLyrics}}, likely due to the artist's limited mainstream exposure. {{highlight|My analysis is based on available track titles}}, featured artists, public song snippets from streaming platforms (e.g., Spotify, Apple Music, Deezer), and Honcho's overall discography themes. Where lyrics aren't fully accessible, {{highlight|I've inferred common motifs from similar trap tracks and Honcho's style.}}
+...For deeper insights, listening to tracks on platforms like Spotify or Deezer is recommended, as {{highlight|lyrics and production details aren't fully documented in public sources.}}
+|From [[Wikipedia:Signs of AI writing/Examples/Haiti Honcho|Draft:Haiti Honcho]] (2026)}}
+{{cob}}
+
+====<span class="anchor" id="Didactic disclaimers"></span>2023–2024====
+{{shortcut|WP:DIDACTIC}}
+Older LLMs (~2023) often added didactic disclaimers about topics being "important to note".<ref name="speroemiprimary">{{cite web |last1=Spero |first1=Max |last2=Emi |first2=Bradley |title=Technical Report on the Pangram AI-Generated Text Classifier |url=https://arxiv.org/abs/2402.14873 |publisher=Arxiv |access-date=6 February 2026}}</ref> This frequently took the form of advice to an imagined reader regarding safety or controversial topics, or disambiguating topics that varied in different locales/jurisdictions. Several such disclaimers appear in OpenAI's GPT-4 system card as examples of "partial refusals".<ref name="openaicdn">{{cite web |title=GPT-4 System Card |url=https://cdn.openai.com/papers/gpt-4-system-card.pdf |website=OpenAI |access-date=16 December 2025}}</ref>
+
+{{ctop|bg=white|Examples}}
+{{blockquote|The emergence of these informal groups reflects a growing recognition of the interconnected nature of urban issues and the potential for ANCs to play a role in shaping citywide policies. {{highlight|However, it's important to note}} that these caucuses operate outside the formal ANC structure and their influence on policy decisions {{highlight|may vary}}.|From [[Special:Diff/1265416814|this 2024 revision]] to [[Advisory Neighborhood Commission]]}}
+
+{{blockquote|{{highlight|It is crucial to differentiate}} the independent AI research company based in Yerevan, Armenia, which is the subject of this report, from these unrelated organizations {{highlight|to prevent confusion}}.|From [[Special:Diff/1292938129|this 2025 revision]] to [[Wikipedia:Signs of AI writing/Examples/Robi Labs|Draft:Robi Labs]]}} 
+
+{{blockquote|{{highlight|It's important to remember}} that what's free in one country might not be free in another, so always check before you use something.|From [https://gitlab.wikimedia.org/repos/web/web-experiments-extension/-/commit/55fdbbb3decdc9b95ae0ef00e98b1108ddc3a498.diff Wikimedia's LLM-generated Simple Summary] of [[Public domain]]}}
+{{cbot}}
 
 ===Phrasal templates and placeholder text===
 {{shortcut|WP:AIPLACEHOLDER}}
@@ -1115,11 +1153,9 @@ Claude responded: That last sentence is the killer — "Subject meets WP:BIO" �
 === Canned assurance of adherence to Wikipedia policies and guidelines ===
 {{tmbox|image=none|text=Words to watch: {{strong|ensured that... adheres to, refined, enhanced, enriched, streamlined, improved, in compliance/complies with, Wikipedia [guidelines/style/standards], revised, verifiability, neutrality, neutral tone, encyclopedic tone, clarity, flow}} }}
 
-AI-generated edit summaries will often [[WP:AIASSURE|reassure the reader]] to a nearly self-conscious extent that the edit was made in compliance with various Wikipedia PAGs like neutrality and sourcing requirements. They will often directly state that these are Wikipedia's guidelines.
+AI-generated edit summaries will often [[WP:AIASSURE|reassure the reader]] to a nearly self-conscious extent that the edit was made in compliance with various Wikipedia PAGs like neutrality and sourcing requirements, often invoking shortcuts like [[WP:V]]. They will often directly state that these are Wikipedia's guidelines. The more of these assurances that are stacked in a single edit summary, the stronger the sign.
 
-Human editors do also cite Wikipedia policies and guidelines in edit summaries. When they do, the summaries are generally either comments clearly intended for other editors (e.g., "Please cite a reliable source for this, see WP:CITE, WP:RS."); or brief statements, often linking to the abbreviation (e.g., "Copy edit per [[MOS:DUPLINK]], [[MOS:OVERLINKING]]."). Human editors are also unlikely to spell out the obvious fact that edits they make on Wikipedia are ''for'' Wikipedia.
-
-The more of these assurances there are stacked in a single edit summary, especially if they cover a wide variety of "improvements" that a human editor is less likely to cover in a single edit, the stronger the sign.
+While human editors are also [[WP:WTF|notorious for over-citing guidelines]], they usually don't do that in edit summaries. When they do, their summaries are generally either comments clearly directed at other editors (e.g., "Please cite a reliable source for this, see WP:CITE, WP:RS."), or vague and terse statements (e.g., "Made the tone a bit more neutral"), rather than the lengthy justifications typical of AI. Human editors are also unlikely to spell out the obvious fact that edits they make on Wikipedia are ''for'' Wikipedia.
 
 {{quote frame|
 Revised the Capabilities section for <mark>clarity and compliance with the Manual of Style;</mark> removed unnecessary language parameters, consolidated overlapping fine-tuning sections, <mark>corrected promotional wording,</mark> and distinguished preprints from established findings.
@@ -1136,9 +1172,9 @@ Reorganize and copyedit <mark>for a more neutral tone.</mark> Condensed lists. <
 === Specific mentions of "preserved" or "retained" information, "avoided" mistakes, and other procedural statements ===
 {{tmbox|image=none|text=Words to watch: {{strong| preserved/preserving, retained/retaining, avoided/avoiding, ensured/ensuring, aimed/aiming to}} }}
 
-It is unusual for a human edit summary to include mention of material that was not edited or things that they didn't do. It is, however, exactly what one might expect from an AI which has been prompted to edit the article to accomplish <var>X</var> and <var>Y</var> but to specifically preserve or avoid changing <var>Z</var>.
+It is unusual for a human edit summary to mention material that was not edited or things that they didn't do. It is, however, exactly what one might expect from an AI which has been prompted to edit the article to accomplish <var>X</var> and <var>Y</var> but to specifically preserve or avoid changing <var>Z</var>.
 
-As seen in the examples below, this typically goes hand in hand with the vague, canned assurances of adherence to/improvement in line with the PAGs/the MOS also discussed in this section; in the format of "Revised [section] to [improve/ensure/etc] [neutrality/verifiability/etc] while preserving [whatever]" or the inverse.
+As seen in the examples below, this typically goes hand in hand with the canned assurances of adherence to/improvement in line with the PAGs/the MOS also discussed in this section; in the format of "Revised [section] to [improve/ensure/etc] [neutrality/verifiability/etc] while preserving [whatever]" or the inverse.
 
 {{quote frame|
 Removed promotional language and revised the passage to use a more neutral, balanced tone <mark>while preserving the original meaning and technical details.</mark>
@@ -1157,11 +1193,11 @@ Reworded lead and body for neutrality and balance: attributed contested claims t
 |Edit summary from [[Special:Diff/1363858070|this July 2026 revision]] to [[Manosphere]]}}
 
 === Overemphasis on presence/reliability of citations ===
-{{tmbox|image=none|text=Words to watch: {{strong| added sourced [information/content/infobox/section], added verified [information/content/infobox/section], added [coverage/citations/references], improved attribution, with [independent/secondary/third-party/peer-reviewed] sources}} }}
+{{tmbox|image=none|text=Words to watch: {{strong|with sourced [information/content/infobox/details], added verified [information/content/etc], with [independent/reliable/secondary/third-party/peer-reviewed] sources}} }}
 
-One of the common general signs of AI generated text is the tendency to [[WP:AIATTR|allude to the existence of coverage but not actually summarise the content of that coverage]]. A similar form of this manifests in edit summaries, where an excessive focus is placed on the fact that the content added is "sourced", "closely attributed" to "reliable sources", that "citations" or "coverage" were added, and so on. They will often note that they are independent or secondary sources, echoing the guidelines on notability or reliability.
+A common sign of AI-generated Wikipedia text is the tendency to [[WP:AIATTR|gratuitously mention the existence of coverage]]. A similar tendency manifests in AI-generated edit summaries, which will proclaim lengthily that articles were "expanded with sourced information," that edits "added independent reliable sources" (often listing those sources in parentheses), or that they included "verified details." Such summaries often go into exhaustive detail about the classification of those sources (e.g., secondary, peer-reviewed, third-party) and the minutiae of what was derived from them.
 
-A human editor is far more likely to focus on the actual content of the prose they added (e.g., "Added info about the artist's debut") rather than only vaguely mentioning the source that information is linked to.
+Human editors, when they mention citations, are more likely to briefly note them and move on (e.g. "Added a source for Kismet", "Added citation, removed citation needed tag").
 
 {{quote frame|
 Build out Professional associations, Regulatory status, and Scope of practice sections <mark>with sourced content;</mark> add Exercise Physiology row to comparison table <mark>with ESSA citations</mark>
@@ -1176,7 +1212,7 @@ Add <mark>sourced Military culture section</mark> covering samurai households,li
 |Edit summary from [[Special:Diff/1363970071|this July 2026 revision]] to [[Culture of Japan]]}}
 
 === Overemphasis on parameter/template names and markup idiosyncracies ===
-AI edit summaries often itemize the specific names of infobox or reference parameters, and templates affected by their edits, often with their original markup, such as brackets, equals signs, and so on. They often specify that they have added "inline citations", "internal links", or other such terminology. Human editors are unlikely to provide this level of granular detail{{snd}}especially if the editor is new and unfamiliar with the minutiae of Wikipedia's markup{{snd}}unless they are using tools like [[WP:AWB|AutoWikiBrowser]], where the summaries will be recognizable boilerplate.
+AI edit summaries often itemize the specific names of infobox or reference parameters, and templates affected by their edits, often with their original markup, such as brackets, equals signs, and so on. Human editors are unlikely to provide this level of granular detail{{snd}}especially if the editor is new and unfamiliar with the minutiae of Wikipedia's markup{{snd}}unless they are using tools like [[WP:AWB|AutoWikiBrowser]], where the summaries will be recognizable boilerplate.
 
 {{quote frame|
 Comprehensive formatting update: Corrected <mark>infobox parameters (image_size)</mark>, integrated the market actors diagram into the regulation section for context, and added a gallery for additional institutional imagery. Refined leadership data and mission details to match the 2025-2026 digital transition milestones
@@ -1292,7 +1328,7 @@ ChatGPT is historically the most widely used chatbot for Wikipedia edits.<ref na
 
 === Biases in content ===
 {{shortcut|WP:AIBIAS|WP:LLMBIAS}}
-Bias occurs in LLMs based upon what the LLM was trained to do or the training data the LLM trained upon. One reason LLMs are biased is their training data (e.g. an LLM's bias being skewed towards occidental countries due to training on data primarily originating from western sources). Many other factors play role, such as the manner the LLM model was designed in, or their systems of prioritization.<ref>{{Cite web |author=<!--Author note credited--> |date= |title=What is Bias (in AI)? |url=https://web.archive.org/web/20261027155444/https://hai.stanford.edu/ai-definitions/what-is-bias-in-ai |access-date=2026-10-27 |website=Stanford HAI |language=en}}</ref> Another factor may be AI hallucinations from less knowledge of a lesser-spoken and used vernacular (such as the Azerbaijani language).<ref>{{Cite web |last=M. Jafarov |first=Yedgar. |date=July 7, 2026 |title=The Azerbaijani Language in Artificial Intelligence: Challenges, Opportunities and Strategic Implications |url=https://web.archive.org/web/20260918010221/https://www.ijsshmr.com/v5i7/Doc/2.pdf |access-date=2026-09-18 |website= |language=en}}</ref>
+Bias occurs in LLMs based upon what the LLM was trained to do or the training data the LLM trained upon. One reason LLMs are biased is their training data (e.g. an LLM's bias being skewed towards occidental countries due to training on data primarily originating from western sources). Many other factors play role, such as the manner the LLM model was designed in, or their systems of prioritization.<ref>{{Cite web |author=<!--Author note credited--> |date= |title=What is Bias (in AI)? |url=https://web.archive.org/web/20261027155444/https://hai.stanford.edu/ai-definitions/what-is-bias-in-ai |access-date=2026-10-27 |website=Stanford HAI |language=en}}</ref> Another factor may be AI hallucinations from less knowledge of a lesser-spoken and used vernacular (such as the Azerbaijani language).<ref>{{Cite web |last= Jafarov |first=Yedgar M. |date=July 7, 2026 |title=The Azerbaijani Language in Artificial Intelligence: Challenges, Opportunities and Strategic Implications |url=https://web.archive.org/web/20260918010221/https://www.ijsshmr.com/v5i7/Doc/2.pdf |access-date=2026-09-18 |website= |language=en}}</ref>
 
 == Signs of human writing ==
 {{shortcut|WP:HUMANSIGNS}}
@@ -1429,21 +1465,17 @@ This sign is most useful when taken in combination with other indicators, not by
 While still produced today as many AI users don't use the latest AI models, those same latest AI models of late (September 2026 and onward) have more and more often been found to be [[hard code]]d to not use em dashes at all. This, however, has the unintended side effect of making LLMs not once dare to use any sort of alternate puctuation, so the overall variety has dropped significantly in their output; commas and periods are more likely now than even human text,{{cn|date=October 2026}} and now that has become its own sign of AI writing.
 
 '''Examples'''
-
-{{cot|bg=#ffffff|From [[User talk:Apep the Serpent God#c-Apep the Serpent God-20250407133000-April 2025|this April 2025 unblock request]] at [[User talk:Apep the Serpent God]]}}
+{{ctop|bg=white|April 2025}}
 {{quote frame|
 I referred to Wikipedia's policies in a discussion with another user, using AI to help me organize my thoughts and better explain the policies I was referencing — something that was reported by the user. [...] If there were any errors in interpretation, they were my own — not mistakes caused by the AI. [...]<br>
 [...] Ultimately, one of the admins blocked me — not because of the AI usage itself, which had already been addressed — but because I didn’t respond to their continued questioning.
-|From [[User talk:Apep the Serpent God#c-Apep the Serpent God-20250407133000-April 2025|this April 2025 unblock request]] at [[User talk:Apep the Serpent God]]}}
-{{cob}}
+|From [[User talk:Vanished 01122026#c-Apep the Serpent God-20250407133000-April 2025|this April 2025 unblock request]] at [[User talk:Vanished 01122026]]}}
 
-{{cot|bg=#ffffff|From {{diff||1286082047|label=this April 2025 revision}} to [[Talk:Dutch Caribbean]]}}
 {{quote frame|
 In practice, many Dutch organizations and businesses use it for '''their own convenience''', even placing it in addresses — e.g., “Curaçao, Dutch Caribbean” — but this only '''adds confusion''' internationally and '''erases national identity'''. You don’t say '''“Netherlands, Europe”''' as an address — yet this kind of mislabeling continues.
 |From {{diff||1286082047|label=this April 2025 revision}} to [[Talk:Dutch Caribbean]]}}
-{{cob}}
+{{cbot}}
 
-{{cot|bg=#ffffff|From [[Wikipedia:Articles for deletion/Lilly Contino#c-Momentoftrue-20250617193700-Cakelot1-20250617192800|this June 2025 comment]] at [[Wikipedia:Articles for deletion/Lilly Contino]]}}
 {{quote frame|
 you're right about one thing — we do seem to have different interpretations of what policy-based discussion entails. [...]
 
@@ -1455,7 +1487,6 @@ Yes, WP:GNG, WP:NOTNEWS, WP:NOTGOSSIP, and the rest of WP:BLP all matter — and
 
 If we disagree on that, then yes — we’re speaking different languages.
 |From [[Wikipedia:Articles for deletion/Lilly Contino#c-Momentoftrue-20250617193700-Cakelot1-20250617192800|this June 2025 comment]] at [[Wikipedia:Articles for deletion/Lilly Contino]]}}
-{{cob}}
 
 === Abrupt cut offs ===
 AI tools used to abruptly stop generating content if an excessive number of tokens had been used for a single response, and further responses required the user to select "continue generating", at least in the case of ChatGPT.

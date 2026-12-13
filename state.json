@@ -21,11 +21,21 @@
       "suspicious_shrink": false,
       "to": 1389557581,
       "truncated": false
+    },
+    {
+      "diff": true,
+      "edits": 16,
+      "found": "2026-12-13T21:17:07Z",
+      "from": 1389557581,
+      "name": "1389557581-1390786860",
+      "suspicious_shrink": false,
+      "to": 1390786860,
+      "truncated": false
     }
   ],
-  "last_checked": "2026-12-06T21:17:07Z",
-  "last_rev_timestamp": "2026-12-04T11:48:27Z",
-  "last_revid": 1389557581,
+  "last_checked": "2026-12-13T21:17:07Z",
+  "last_rev_timestamp": "2026-12-10T23:29:17Z",
+  "last_revid": 1390786860,
   "page": "Wikipedia:Signs_of_AI_writing",
   "watcher_version": "0.2.2"
 }
